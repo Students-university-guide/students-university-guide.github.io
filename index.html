@@ -1,0 +1,114 @@
+<! DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+	 <title>University Student Guide</title>
+	 
+ <link rel="stylesheet" href="style.css">
+	 
+<style>
+body {font-family:Arial;
+background-color: #eef3fa;}
+	 
+header {background-color: #d7e3fc;
+padding:15px;
+text-align: center;
+font-style:"Comic sans MS";}
+		
+nav a{margin:10px;
+text-decoration:none;
+color: #2f4f75;
+font-weight:bold;}
+	 
+img {width:100%;
+height:100%;
+object-fit:cover;
+margin-top:10px;
+border-radius:8px;}
+	
+.content {padding: 20px;}
+
+footer {background-color; #d7e3fc;
+text-align: center;
+padding: 10px;
+margin-top: 20px;
+font-style:"Georgia";}
+	  
+</style>
+</head>
+
+<body>
+
+<Header>
+<h1> University Student Guide </h1>
+<nav>
+    <a href="index.html">Home</a>
+	<a href="tips.html">Study Tips</a>
+	<a href="time.html">Time managment</a>
+	<a href="apps.html">Useful Apps</a>
+	<a href="resources.html">Learning Resources</a>
+	<a href="contact.html">Contact Us</a>
+</nav>
+</header>
+
+<img src="https://img.freepik.com/premium-vector/study-room-interior_1302918-530.jpg" alt="Study Image">
+<div class="content">
+ <main class="content">
+        <div class="welcome-box">
+     <h2>Welcome to Your Student Success Hub!</h2>
+<p>This website provides helpful information for university students such as study tips, time managment ideas, and useful educational apps and learning resources.</p>
+</div>
+
+ <div style="background-color: #f0f8ff; padding: 15px; border-left: 5px solid #2f4f75; margin: 20px 0;">
+            <h3 style="color: #2f4f75;">Quick Tip of the Day</h3>
+            <p id="daily-tip">Loading tip...</p>
+ </div>
+ 
+  <div class="features">
+            <div class="feature">
+                <h3>📚 Study Tips</h3>
+                <p>Learn effective study techniques and improve your academic performance.</p>
+ </div>
+ 
+   <div class="feature">
+                <h3>⏰ Time Management</h3>
+                <p>Master your schedule and balance studies with personal life.</p>
+   </div>
+   
+ <div class="feature">
+                <h3>📱 Useful Apps</h3>
+                <p>Discover apps that can boost your productivity and organization.</p>
+            </div
+
+</div>
+<div style="margin: 30px 0; text-align: center;">
+            <h3>Motivational Audio</h3>
+            <audio controls style="width: 100%; max-width: 500px;">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+ 
+            </audio>
+            <p><small>Audio source: SoundHelix (example)</small></p>
+        </div>
+    </main>			
+
+<footer>
+<p>© 2025 University Student Guide | Project for CSWD1103 Web Development I</p>
+ <p>Designed by ALZAHRAA ALAJAMI</p>
+ </footer>
+ 
+  <script>
+        const tips = [
+            "Study in 25-minute intervals with 5-minute breaks (Pomodoro Technique).",
+            "Review your notes within 24 hours of class to retain 60% more information.",
+            "Use active recall by testing yourself instead of just re-reading.",
+            "Teach what you've learned to someone else to solidify understanding.",
+            "Get enough sleep - it's crucial for memory consolidation." ];
+		
+document.getElementById('daily-tip').textContent = 
+            tips[Math.floor(Math.random() * tips.length)];
+ console.log("Website loaded successfully!");
+  </script>
+</body>
+</html>
+
+

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - University Student Guide</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .contact-form, .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .success-message {
+            display: none;
+            background-color: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Contact Us</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="tips.html">Study Tips</a>
+            <a href="time.html">Time Management</a>
+            <a href="apps.html">Useful Apps</a>
+            <a href="resources.html">Learning Resources</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <h2>Get in Touch</h2>
+        <p>Have questions or suggestions? Fill out the form below or use the contact information.</p>
+
+        <div class="contact-container">
+            
+            <div class="contact-form">
+                <h3>Send us a Message</h3>
+                
+                <!-- Success Message -->
+                <div id="successMessage" class="success-message">
+                    Thank you! Your message has been sent successfully.
+                </div>
+
+                <form id="contactForm">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="studentType">Student Type:</label>
+                    <select id="studentType" name="studentType">
+                        <option value="undergraduate">Undergraduate</option>
+                        <option value="graduate">Graduate</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject">
+                        <option value="study">Study Tips</option>
+                        <option value="time">Time Management</option>
+                        <option value="apps">Useful Apps</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <label>
+                        <input type="checkbox" name="subscribe" checked>
+                        Subscribe to our monthly newsletter
+                    </label>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+ 
+<div class="contact-info">
+        <h3>Our Information</h3>
+        <p><strong>Email:</strong>46S2473@utas.edu.om</p>
+        <p><strong>Phone:</strong> +968 91234567</p>
+        <p><strong>Address:</strong> University Campus, Salalah, Oman</p>
+                
+<h4>Office Hours</h4>
+
+<table>
+                    <tr>
+                        <th>Day</th>
+                        <th>Hours</th>
+                    </tr>
+                    <tr>
+                        <td>Sunday - Thursday</td>
+                        <td>8:00 AM - 4:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Closed</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>Closed</td>
+                    </tr>
+ </table>
+ </div>
+</div>
+</main>
+
+    <footer>
+        <p>©️ 2025 University Student Guide</p>
+		<p>Designed by ALZAHRAA ALAJAMI</p>
+    </footer>
+
+<script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent form submission
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById
+			('email').value;
+            const message = document.getElementById('message').value;
+            
+            // Simple validation
+            if (name && email && message) {
+                // Show success message
+                document.getElementById('successMessage').style.display = 'block';
+                
+                // Reset form
+                document.getElementById('contactForm').reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(function() {
+                    document.getElementById('successMessage').style.display = 'none';
+                }, 5000);
+                
+                // In a real application, you would send data to a server here
+                console.log('Form submitted:', { name, email, message });
+            } else {
+                alert('Please fill in all required fields.');
+            }
+        });
+    </script>
+</body>
+</html>
